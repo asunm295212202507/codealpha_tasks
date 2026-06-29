@@ -4,15 +4,6 @@
 
 Internship tasks completed as part of the **CodeAlpha Artificial Intelligence Internship Program** — June 2026 Batch.
 
- 
-
-**Intern:** Sandra Fiona 
-
-**GitHub:** [@sandrafiona-dev](https://github.com/sandrafiona-dev) 
-
-**Repo:** [codealpha_tasks](https://github.com/sandrafiona-dev/codealpha_tasks)
-
- 
 
 ---
 
